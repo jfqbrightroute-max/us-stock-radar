@@ -1,8 +1,8 @@
 {
-  "started_at_utc": "2026-12-02T18:24:44.096641+00:00",
-  "finished_at_utc": "2026-12-02T18:29:22.109431+00:00",
-  "ticker_count": 6950,
-  "signal_count": 565,
+  "started_at_utc": "2026-12-03T22:14:34.574880+00:00",
+  "finished_at_utc": "2026-12-03T22:23:39.993909+00:00",
+  "ticker_count": 6946,
+  "signal_count": 510,
   "total_batches": 35,
   "failed_batches": 0
 }
